@@ -1,0 +1,502 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --slantedText: "Grand Hotel", cursive;
+    --primaryColor: #7ef005;
+    --secondaryColor: #f5af40;
+    --mainDark: #f1d4d4;
+    --mainGary: #dfcdcd;
+    --mainwhite: #f7efeff6;
+    --mainTransition: all 0.3s ease-in-out;
+    --letterspacing: 0.5rem;
+    --mainSpacing: 0.5rem;
+}
+
+body {
+    font-family: "catamaran", sans-serif, sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+}
+
+.text-white {
+    color: var(--mainwhite);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-primary {
+    color: var(--primaryColor);
+}
+
+.header {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("./images (12).jfif") center/cover no-repeat fixed;
+    position: relative;
+}
+
+.banner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    letter-spacing: var(--letterspacing);
+}
+
+.banner-subtitel {
+    font-size: 2rem;
+    font-family: var(--slantedText);
+    color: var(--primaryColor);
+    animation: slideFromRight 5s ease-in-out;
+}
+
+.banner-title {
+    margin-top: 2.5rem;
+    text-transform: uppercase;
+    font-size: 3.2rem;
+    color: var(--mainwhite);
+    line-height: 1.2;
+    animation: slideFromLeft 5s ease-in-out;
+}
+
+.main-btn:hover,
+.banner-button:hover {
+    color: var(--mainwhite);
+    opacity: 0.7;
+
+}
+
+.banner-button {
+    display: inline-block;
+    background: var(--primaryColor);
+    color: var(--mainwhite);
+    text-transform: uppercase;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    border-radius: 0.5rem;
+    margin-top: 2rem;
+    animation: show 0.5s ease-in-out;
+}
+
+@keyframes show {
+    0% {
+        opacity: 0;
+        transform: scale(2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes slideFromRight {
+    0% {
+        transform: translateX(1000px)
+    }
+
+    50% {
+        transform: translateX(-200px);
+    }
+
+    75% {
+        transform: translateX(50px);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+@keyframes slideFromLeft {
+    0% {
+        transform: translateX(-1000px)
+    }
+
+    50% {
+        transform: translateX(-200px);
+    }
+
+    75% {
+        transform: translateX(-50px);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+.content-divider {
+    height: 0.5rem;
+    background: linear-gradient(to left, var(--primaryColor), var(--secondaryColor), var(--primaryColor));
+}
+
+.skills {
+    background: var(--mainGary);
+
+}
+
+.skill {
+    padding: 2.5rem 0;
+    text-align: center;
+    transition: var(--mainTransition);
+    display: inline-block;
+
+}
+
+.skill-title {
+    margin-bottom: 1.5rem 0;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: var(--letterspacing);
+    color: var(--primaryColor);
+    transition: var(--mainTransition);
+
+
+}
+
+.skill-text {
+    margin: 0 auto;
+    max-width: 13rem;
+}
+
+.skill:hover {
+    background: var(--primaryColor);
+    color: var(--mainwhite);
+}
+
+.skill:hover .skill-title {
+    color: var(--mainwhite);
+}
+
+.skill:hover .skill-icon {
+    transform: translateY(-5px)
+}
+
+@media screen and (main-width:576px) {
+    .skill {
+        float: left;
+        width: 50%;
+    }
+
+}
+
+@media screen and (main-width:1200px) {
+    .skill {
+
+        width: 25%;
+    }
+
+}
+
+.section-center {
+    padding: 4rem 0;
+    width: 80vw;
+    max-width: 1170px;
+    margin: 0 auto;
+
+}
+
+.section-subtitle {
+    font-size: 2rem;
+    font-family: var(--slantedText);
+    letter-spacing: var(--letterspacing);
+    text-transform: capitalize;
+    color: var(--primaryColor);
+}
+
+.section-title {
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+.about-img,
+.about-info {
+    padding: 2rem 0;
+}
+
+.about-picture-countiner {
+    background: var(--mainDark);
+    border: 0.2rem solid var(--mainwhite);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.about-pictuer {
+    width: 100%;
+    display: block;
+    transition: var(--mainTransition);
+}
+
+.about-picture-countiner:hover .about-pictuer {
+    opacity: 0.5;
+    transform: scale(1.2);
+}
+
+.about-text {
+    margin: 1rem 0;
+    max-width: 26rem;
+}
+
+@media screen and (min-width: 992px) {
+
+    .about-img,
+    .about-info {
+        float: left;
+        width: 50%;
+        padding: 2rem;
+    }
+
+}
+
+.products {
+    background: var(--mainDark);
+    padding: 2rem 0;
+}
+
+.products-info {
+    padding: 2rem 0;
+}
+
+.product-inventory {
+
+    padding: 2rem 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1));
+    gap: 2rem;
+}
+
+.products-info,
+.product-inventory {
+    padding: 2rem 0;
+}
+
+.product-text {
+    color: var(--mainwhite);
+    margin: 1rem 0;
+    max-width: 26rem;
+}
+
+.product-img {
+    width: 100%;
+    height: 17rem;
+    object-fit: cover;
+    display: block;
+    border-radius: 0.4rem;
+}
+
+.product-title {
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    color: rgb(59, 59, 53);
+    letter-spacing: var(--letterspacing);
+}
+
+.product-price {
+    font-family: var(--slantedText);
+    color: var(--primaryColor);
+    letter-spacing: var(--letterspacing);
+}
+
+@media screen and (min-width: 768px) {
+    .product {
+        float: left;
+        width: 50%;
+        padding: 2rem 1rem;
+    }
+
+    .products-info {
+        padding: 2rem 1rem;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .product {
+        width: 33.3%;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .products-info {
+        float: left;
+        width: 30%;
+    }
+
+    .product-inventory {
+        float: left;
+        width: 70%;
+
+    }
+
+    .products {
+        padding: 1.5rem 1rem 0 1rem;
+    }
+}
+
+
+.contact {
+    padding-top: 2rem;
+}
+
+.contact-item {
+    margin-bottom: 3rem;
+}
+
+.contact-title {
+    color: var(--primaryColor);
+    font-family: var(--slantedText);
+    text-transform: uppercase;
+    letter-spacing: calc(var(--letterspacing) *2);
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-text {
+    text-transform: uppercase;
+}
+
+.form-control {
+    display: block;
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid var(--primaryColor);
+    outline: none;
+    margin: 2rem 0;
+    padding: 1.3rem 0;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.form-control::placeholder {
+    color: var(--primaryColor);
+    text-transform: uppercase;
+    letter-spacing: var(--letterspacing);
+}
+
+@media screen and (min-width:992px) {
+
+    .contact-info,
+    .contact-form {
+        float: left;
+        width: 50%;
+        padding: 0 1rem;
+
+    }
+
+    .contact-info {
+        padding-top: 5rem;
+    }
+    
+}
+
+.footer{
+   background: var(--mainwhite); 
+   text-align: center;
+}
+.social-icon{
+    color: rgb(15, 15, 15);
+    font-size: 1.3rem;
+    margin-right: 1rem;
+    transition: var(--mainTransition);
+
+}
+
+.social-icon:hover{
+    color: white;
+}
+
+.footer-text{
+    text-transform: uppercase;
+    color: var(--primaryColor);
+    letter-spacing: var(--letterspacing);
+    margin-top: 1rem;
+    font-size: 0.85rem;
+}
+
+.nav-btn{
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    color: var(--mainwhite);
+    margin: 1rem 1.3rem;
+    font-size: 2rem;
+    animation: bounce  2s ease-in-out infinite;
+    cursor: pointer;
+}
+
+@keyframes bounce{
+    0%{
+        transform: scale(1);
+    }
+
+     50%{
+        transform: scale(1.5);
+    }
+
+     100%{
+        transform: scale(1);
+    }
+}
+
+.navbar{
+    position: fixed;
+    top:0;
+    left: 0;
+    right:0;
+    bottom: 0;
+    z-index: 2;
+    background: var(--mainDark);
+    padding-top: 1rem;
+    padding-left: 2rem;
+    transition: var(--mainTransition);
+    transform: translateX(-100%);
+
+}
+
+.showNav{
+    transform: translateX(0);
+}
+
+.nav-close{
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.nav-items{
+    list-style-type: none;
+
+}
+
+.nav-link{
+    display: block;
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: var(--primaryColor);
+    transition: var(--mainTransition);
+
+}
+
+.nav-link:hover{
+    color: var(--secondaryColor);
+    padding-left: 0.5rem;
+
+}
+
+@media screen and (min-width :768px)  {
+.navbar{
+    width: 300vw;
+    max-width: 20rem;
+}  
+}
